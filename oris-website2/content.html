@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>אוסף של אורי</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="content-page">
+    <div class="accent-orb" id="orb"></div>
+
+    <div class="banner" id="banner"></div>
+
+    <!-- Books grid — p=1 -->
+    <div class="items-row" id="books-section" style="display:none">
+      <div class="book-card"><img src="images/books/IMG_3478.jpeg" alt="ספר"></div>
+      <div class="book-card"><img src="images/books/IMG_3479.jpeg" alt="ספר"></div>
+      <div class="book-card"><img src="images/books/IMG_3480.jpeg" alt="ספר"></div>
+      <div class="book-card"><img src="images/books/IMG_3481.jpeg" alt="ספר"></div>
+      <div class="book-card"><img src="images/books/IMG_3482.jpeg" alt="ספר"></div>
+      <div class="book-card"><img src="images/books/IMG_3484.jpeg" alt="ספר"></div>
+      <div class="book-card"><img src="images/books/IMG_3485.jpeg" alt="ספר"></div>
+      <!-- Missing-book slot: hover returns books to chaos -->
+      <div class="blank-space" id="blank-space-books"></div>
+      <div class="book-card"><img src="images/books/IMG_3486.jpeg" alt="ספר"></div>
+      <div class="book-card"><img src="images/books/IMG_3487.jpeg" alt="ספר"></div>
+      <div class="book-card"><img src="images/books/IMG_3488.jpeg" alt="ספר"></div>
+      <div class="book-card"><img src="images/books/IMG_3489.jpeg" alt="ספר"></div>
+      <div class="book-card"><img src="images/books/IMG_3490.jpeg" alt="ספר"></div>
+      <div class="book-card"><img src="images/books/IMG_3491.jpeg" alt="ספר"></div>
+    </div>
+
+    <!-- Spices grid — p=2 -->
+    <div class="items-row" id="spices-section" style="display:none">
+      <div class="item-card"><img src="images/spices/1.png" alt="תבלין"></div>
+      <div class="item-card"><img src="images/spices/2.png" alt="תבלין"></div>
+      <div class="item-card"><img src="images/spices/3.png" alt="תבלין"></div>
+      <div class="item-card"><img src="images/spices/4.png" alt="תבלין"></div>
+      <div class="item-card"><img src="images/spices/5.png" alt="תבלין"></div>
+      <div class="item-card"><img src="images/spices/6.png" alt="תבלין"></div>
+      <div class="item-card"><img src="images/spices/7.png" alt="תבלין"></div>
+      <div class="item-card"><img src="images/spices/8.png" alt="תבלין"></div>
+      <div class="item-card"><img src="images/spices/9.png" alt="תבלין"></div>
+      <div class="item-card"><img src="images/spices/10.png" alt="תבלין"></div>
+      <div class="item-card"><img src="images/spices/12.png" alt="תבלין"></div>
+      <div class="item-card"><img src="images/spices/13.png" alt="תבלין"></div>
+      <div class="item-card"><img src="images/spices/14.png" alt="תבלין"></div>
+      <div class="item-card"><img src="images/spices/15.png" alt="תבלין"></div>
+      <div class="item-card"><img src="images/spices/16.png" alt="תבלין"></div>
+      <div class="item-card"><img src="images/spices/17.png" alt="תבלין"></div>
+      <div class="item-card"><img src="images/spices/18.png" alt="תבלין"></div>
+      <!-- Missing-spice slot -->
+      <div class="blank-space" id="blank-space-spices"></div>
+      <div class="item-card"><img src="images/spices/19.png" alt="תבלין"></div>
+      <div class="item-card"><img src="images/spices/20.png" alt="תבלין"></div>
+      <div class="item-card"><img src="images/spices/21.png" alt="תבלין"></div>
+      <div class="item-card"><img src="images/spices/22.png" alt="תבלין"></div>
+      <div class="item-card"><img src="images/spices/23.png" alt="תבלין"></div>
+      <div class="item-card"><img src="images/spices/24.png" alt="תבלין"></div>
+      <div class="item-card"><img src="images/spices/25.png" alt="תבלין"></div>
+      <div class="item-card"><img src="images/spices/26.png" alt="תבלין"></div>
+      <div class="item-card"><img src="images/spices/27.png" alt="תבלין"></div>
+      <div class="item-card"><img src="images/spices/28.png" alt="תבלין"></div>
+      <div class="item-card"><img src="images/spices/29.png" alt="תבלין"></div>
+      <div class="item-card"><img src="images/spices/30.png" alt="תבלין"></div>
+    </div>
+
+    <!-- Toys grid — p=3 -->
+    <div class="items-row" id="toys-section" style="display:none">
+      <div class="item-card"><img src="images/toys/2.png" alt="צעצוע"></div>
+      <div class="item-card"><img src="images/toys/3.png" alt="צעצוע"></div>
+      <div class="item-card"><img src="images/toys/4.png" alt="צעצוע"></div>
+      <!-- Missing-toy slot -->
+      <div class="blank-space" id="blank-space-toys"></div>
+      <div class="item-card"><img src="images/toys/5.png" alt="צעצוע"></div>
+      <div class="item-card"><img src="images/toys/6.png" alt="צעצוע"></div>
+      <div class="item-card"><img src="images/toys/7.png" alt="צעצוע"></div>
+      <div class="item-card"><img src="images/toys/8.png" alt="צעצוע"></div>
+      <div class="item-card"><img src="images/toys/9.png" alt="צעצוע"></div>
+      <div class="item-card"><img src="images/toys/10.png" alt="צעצוע"></div>
+      <div class="item-card"><img src="images/toys/11.png" alt="צעצוע"></div>
+      <div class="item-card"><img src="images/toys/12.png" alt="צעצוע"></div>
+      <div class="item-card"><img src="images/toys/חולצה.png" alt="צעצוע"></div>
+    </div>
+
+    <!-- Work-in-progress fallback (unused now but kept as safety net) -->
+    <div class="wip-message" id="wip-section" style="display:none">
+      <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="rgba(122,109,142,0.55)" stroke-width="1.4"
+        stroke-linecap="round">
+        <circle cx="12" cy="12" r="9" />
+        <polyline points="12 7 12 12 15 14" />
+      </svg>
+      <p>הדף בבנייה...</p>
+    </div>
+  </div>
+
+  <a href="index.html" class="back-btn" aria-label="חזרה">
+    <svg class="arrow-icon" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#7a6d8e" stroke-width="2.5"
+      stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="9 18 15 12 9 6" />
+    </svg>
+  </a>
+
+  <script>
+    const banners = [
+      'ספרים בנושאים ספציפיים',
+      'תבלינים לפי צבעים',
+      'צעצועים על קפיץ'
+    ];
+    const colors = ['#f7c5d0', '#d4c5f9', '#c5f0e0'];
+
+    const p = Math.min(Math.max(parseInt(new URLSearchParams(location.search).get('p')) || 1, 1), 3);
+    const idx = p - 1;
+
+    document.title = banners[idx];
+    document.getElementById('banner').textContent = banners[idx];
+    document.getElementById('orb').style.background = colors[idx];
+
+    const sections = ['books-section', 'spices-section', 'toys-section'];
+    const blanks = ['blank-space-books', 'blank-space-spices', 'blank-space-toys'];
+
+    const row = document.getElementById(sections[idx]);
+    const blank = document.getElementById(blanks[idx]);
+
+    row.style.display = 'flex';
+
+    let timer;
+    const toOrder = () => { clearTimeout(timer); row.classList.add('ordered'); };
+    const toChaos = (ms = 0) => {
+      clearTimeout(timer);
+      timer = setTimeout(() => row.classList.remove('ordered'), ms);
+    };
+
+    row.addEventListener('mouseover', e => {
+      if (e.target.closest('.book-card') || e.target.closest('.item-card')) toOrder();
+    });
+    row.addEventListener('mouseleave', () => toChaos(80));
+    blank.addEventListener('mouseenter', () => toChaos(0));
+  </script>
+</body>
+
+</html>
